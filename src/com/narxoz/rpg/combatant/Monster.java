@@ -16,10 +16,10 @@ public class Monster {
         this.attackPower = attackPower;
     }
 
-    public String getName()       { return name; }
-    public int getHp()            { return hp; }
-    public int getAttackPower()   { return attackPower; }
-    public boolean isAlive()      { return hp > 0; }
+    public String getName() { return name; }
+    public int getHp() { return hp; }
+    public int getAttackPower() { return attackPower; }
+    public boolean isAlive() { return hp > 0; }
 
     /**
      * Reduces this monster's HP by the given amount, clamped to zero.
