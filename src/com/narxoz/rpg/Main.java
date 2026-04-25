@@ -16,12 +16,11 @@ import java.util.List;
 
 /**
  * Entry point for Homework 8 — The Haunted Tower: Ascending the Floors.
- *
  * Build your heroes, floors, tower runner, and execute the climb here.
  */
 public class Main {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         // TODO (student): Create at least 2 heroes with different starting states
         Hero gojo = new Hero("Satoru Gojo", 120, 22, 3);
         gojo.setState(new BerserkState());
